@@ -32,6 +32,9 @@ computed once in one place and every endpoint's key set is pinned by a test —
 after a bug where the main view was wrong on 7 of 10 fields because three code
 paths each defined "the fleet" their own way.
 
+The public demo uses synthetic data and includes Cards, Heatmap Grid, Floorplan,
+and an interactive 3D rack inspector; it never connects to real switches.
+
 **[printer-monitor](https://olay097056.github.io/printer-monitor-demo/)** · *source closed — employer work, happy to walk through it*
 
 Hourly SNMP poll of a 20-printer fleet against the standard Printer-MIB
@@ -163,6 +166,8 @@ Every repo has a README in English and Thai.
 สถานะของ fleet คำนวณครั้งเดียวที่เดียว และชุดคีย์ของทุก endpoint ล็อกไว้ด้วยเทส
 กฎนี้มาจากบั๊กจริงที่หน้าหลักแสดงค่าผิดไป 7 จาก 10 คีย์ เพราะโค้ดสามเส้นทาง
 ต่างคนต่างนิยามคำว่า fleet กันเอง
+
+เดโมสาธารณะใช้ข้อมูลสังเคราะห์ มีมุมมอง Cards, Heatmap Grid, Floorplan และ Rack 3D ที่เลือกดูสวิตช์กับพอร์ตตัวอย่างได้ โดยไม่เชื่อมต่อกับสวิตช์จริง
 
 **[printer-monitor](https://olay097056.github.io/printer-monitor-demo/)** · *โค้ดปิด งานบริษัท ยินดีพาดูเป็นรายคน*
 
