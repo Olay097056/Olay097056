@@ -93,6 +93,15 @@ caret-separated line format the door-access system expects
 department and inline validation before the file can be saved — the format
 HR used to build by hand, one column at a time.
 
+### The team desk
+
+**[team-notes-hub](https://github.com/Olay097056/team-notes-hub)** · [▶ synthetic demo](https://olay097056.github.io/team-notes-hub-demo/)
+
+A shared workspace for team manuals, notes, and files, with folders, tags,
+full-text search, rich notes, and attachments. Built with Next.js and PostgreSQL;
+the container stack includes daily database and file backups. The public demo is
+static, read-only, and uses synthetic content.
+
 ### Off the clock
 
 **[portfolio-tracker](https://github.com/Olay097056/portfolio-tracker)** · [▶ live app](https://portfolio-tracker-taupe-two.vercel.app)
@@ -210,6 +219,15 @@ Web VMS ที่เขียนแทน iVMS-4200 สำหรับกล้�
 ควบคุมประตูต้องการเป๊ะๆ (`Name^EN^^CostCenter^StartDate^EndDate^Doors`
 คั่นด้วยเครื่องหมาย ^) มี preset ประตูตามแผนกให้เลือก และตรวจความถูกต้อง
 ก่อนบันทึกไฟล์ได้เลย จากเดิมที่ HR ต้องมาเรียงคอลัมน์เองทีละแถว
+
+### พื้นที่ทำงานร่วมกัน
+
+**[team-notes-hub](https://github.com/Olay097056/team-notes-hub)** · [▶ ดูเดโมข้อมูลจำลอง](https://olay097056.github.io/team-notes-hub-demo/)
+
+พื้นที่กลางสำหรับคู่มือ บันทึก และไฟล์ของทีม มีโฟลเดอร์ แท็ก ค้นหาข้อความ
+บันทึกแบบ rich text และแนบไฟล์ พัฒนาด้วย Next.js และ PostgreSQL
+พร้อมระบบสำรองฐานข้อมูลและไฟล์รายวัน เดโมสาธารณะเป็นหน้าแบบอ่านอย่างเดียว
+และใช้ข้อมูลจำลองทั้งหมด
 
 ### นอกเวลางาน
 
