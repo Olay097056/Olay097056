@@ -46,21 +46,9 @@ frontend behind a single password.
 
 ### The endpoints
 
-**[txt-to-excel](https://github.com/Olay097056/txt-to-excel)** · [▶ try it](https://olay097056.github.io/txt-to-excel/)
+**[ETWIN Monitor](https://github.com/Olay097056/etwin-monitor-demo)** · [▶ try it](https://olay097056.github.io/etwin-monitor-demo/)
 
-Reads the raw export of ETWIN card-reader terminals and names which terminal is
-malfunctioning. Two detection layers: hard rules for impossible values, and
-per-terminal frequency for values that are perfectly legal but abnormal *for
-that unit* — the failure mode where a reader quietly mangles a digit and nobody
-notices until someone's attendance stops adding up.
-
-**[time-etwin](https://olay097056.github.io/time-etwin-demo/)** · *source closed — employer work, happy to walk through it*
-
-The other half of the same problem: floor staff can see a reader is broken but
-have no way to say which one. A floor plan with the readers pinned on it, so
-they report from where the thing is rather than what it is called. The rebuilt
-app also carries the txt-to-excel analysis in the same page — flag a machine
-from the log and it lights up on the map.
+A dashboard for checking attendance-terminal health, file intake, and suspicious records. It separates structurally invalid entries from unusual but valid-looking patterns. The public demo uses synthetic data only.
 
 ### The control room
 
@@ -179,20 +167,9 @@ linear regression ทุกตลับมีกราฟของตัวเ�
 
 ### อุปกรณ์ปลายทาง
 
-**[txt-to-excel](https://github.com/Olay097056/txt-to-excel)** · [▶ ลองใช้](https://olay097056.github.io/txt-to-excel/)
+**[ETWIN Monitor](https://github.com/Olay097056/etwin-monitor-demo)** · [▶ ลองใช้](https://olay097056.github.io/etwin-monitor-demo/)
 
-อ่านไฟล์ export จากเครื่องรูดบัตร ETWIN แล้วบอกว่าเครื่องไหนกำลังมีปัญหา
-
-ตรวจสองชั้น ชั้นแรกเป็นกฎตายตัวจับค่าที่เป็นไปไม่ได้ ชั้นที่สองดูความถี่รายเครื่อง
-จับค่าที่ถูกต้องทุกอย่างแต่ผิดปกติสำหรับเครื่องนั้น เพราะเครื่องที่อ่านเลขเพี้ยน
-จะไม่บอกใคร กว่าจะรู้ก็ตอนเวลาเข้างานของใครสักคนไม่ตรง
-
-**[time-etwin](https://olay097056.github.io/time-etwin-demo/)** · *โค้ดปิด งานบริษัท ยินดีพาดูเป็นรายคน*
-
-อีกด้านของปัญหาเดียวกัน คนหน้างานเห็นว่าเครื่องเสีย แต่บอกไม่ถูกว่าเครื่องไหน
-เลยทำแผนผังพื้นที่ปักหมุดเครื่องไว้ ให้แจ้งจากตรงที่ของมันตั้งอยู่
-ไม่ต้องรู้ว่ามันชื่อรหัสอะไร แอปที่สร้างใหม่รวมการวิเคราะห์ log แบบ txt-to-excel
-ไว้ในหน้าเดียว เลือกเครื่องจาก log แล้วไฮไลต์บนแผนผังให้ทันที
+แดชบอร์ดตรวจสถานะเครื่องลงเวลา ไฟล์ที่นำเข้า และรายการผิดปกติ แยกข้อมูลผิดรูปแบบออกจากข้อมูลที่ถูกฟอร์แมตแต่ผิดจากรูปแบบปกติ เดโมสาธารณะใช้ข้อมูลจำลองเท่านั้น
 
 ### ห้องคุมกล้อง
 
