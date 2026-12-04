@@ -46,9 +46,9 @@ frontend behind a single password.
 
 ### The endpoints
 
-**[ETWIN Monitor](https://github.com/Olay097056/etwin-monitor-demo)** · [▶ try it](https://olay097056.github.io/etwin-monitor-demo/)
+**[ETwin Monitor](https://github.com/Olay097056/etwin-monitor-demo)** · [▶ Live demo](https://olay097056.github.io/etwin-monitor-demo/)
 
-A dashboard for checking attendance-terminal health, file intake, and suspicious records. It separates structurally invalid entries from unusual but valid-looking patterns. The public demo uses synthetic data only.
+The original attendance-monitoring interface, running on synthetic data. Check terminal health, review incoming files, filter flagged records, and generate a sample system report. Structurally invalid entries are separated from valid-looking anomalies.
 
 ### The control room
 
@@ -167,9 +167,9 @@ linear regression ทุกตลับมีกราฟของตัวเ�
 
 ### อุปกรณ์ปลายทาง
 
-**[ETWIN Monitor](https://github.com/Olay097056/etwin-monitor-demo)** · [▶ ลองใช้](https://olay097056.github.io/etwin-monitor-demo/)
+**[ETwin Monitor](https://github.com/Olay097056/etwin-monitor-demo)** · [▶ เปิดเดโม](https://olay097056.github.io/etwin-monitor-demo/)
 
-แดชบอร์ดตรวจสถานะเครื่องลงเวลา ไฟล์ที่นำเข้า และรายการผิดปกติ แยกข้อมูลผิดรูปแบบออกจากข้อมูลที่ถูกฟอร์แมตแต่ผิดจากรูปแบบปกติ เดโมสาธารณะใช้ข้อมูลจำลองเท่านั้น
+เดโมใช้หน้าจอต้นฉบับกับข้อมูลจำลอง ลองดูสถานะเครื่องลงเวลา ตรวจไฟล์นำเข้า กรองรายการที่ถูกตั้งธง และสร้างรายงานตัวอย่าง ระบบแยกข้อมูลผิดรูปแบบออกจากข้อมูลที่ดูถูกต้องแต่ผิดสังเกต
 
 ### ห้องคุมกล้อง
 
