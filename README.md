@@ -95,13 +95,6 @@ static, read-only, and uses synthetic content.
 
 ### Off the clock
 
-**[portfolio-tracker](https://github.com/Olay097056/portfolio-tracker)** · [▶ live app](https://portfolio-tracker-taupe-two.vercel.app)
-
-Stock portfolio tracker with signal scanners and an AI analyst layer. Its
-confidence score was measured against real outcomes, found to predict nothing,
-and thrown out — replaced by a fitted logistic regression and an LLM read shown
-side by side, rather than re-weighted until it looked better.
-
 **[thai-lottery-stats](https://github.com/Olay097056/thai-lottery-stats)** · [▶ run the backtest](https://olay097056.github.io/thai-lottery-stats/demo/)
 
 Backtests every Thai lottery "lucky number formula" against 780 real draws with
@@ -212,14 +205,6 @@ Web VMS ที่เขียนแทน iVMS-4200 สำหรับกล้�
 และใช้ข้อมูลจำลองทั้งหมด
 
 ### นอกเวลางาน
-
-**[portfolio-tracker](https://github.com/Olay097056/portfolio-tracker)** · [▶ เปิดแอปจริง](https://portfolio-tracker-taupe-two.vercel.app)
-
-เว็บบริหารพอร์ตหุ้น มีสแกนสัญญาณกับชั้น AI ที่เขียนบทวิเคราะห์ให้
-
-คะแนนความมั่นใจตัวเดิมเอาไปวัดกับผลจริงแล้วพบว่าทำนายอะไรไม่ได้เลย ก็เลยทิ้ง
-แล้วเปลี่ยนเป็น logistic regression ที่ fit กับผลในอดีต วางคู่กับบทวิเคราะห์จาก LLM
-แทนที่จะปรับน้ำหนักไปเรื่อยจนตัวเลขดูดีขึ้น
 
 **[thai-lottery-stats](https://github.com/Olay097056/thai-lottery-stats)** · [▶ รัน backtest](https://olay097056.github.io/thai-lottery-stats/demo/)
 
